@@ -1,6 +1,6 @@
 # Machine Learning Practice Notebooks
 
-This repository is a collection of Jupyter notebooks for learning data analysis, NumPy, pandas, and core machine learning algorithms. The notebooks include guided IBM/Coursera-style exercises, examples, practice problems, and final projects.
+This repository is a collection of Jupyter notebooks for learning data analysis, NumPy, pandas, and core machine learning algorithms. 
 
 ## Repository structure
 
